@@ -1,0 +1,76 @@
+month,subregion,region,games,locations,places,games_in_month,share_of_games
+2026-09,"US, Canada & Greenland",North America,15,18,"Brookings, Oregon, USA; Shanksville, Pennsylvania, USA; Gander, Newfoundland, Canada; Binghamton, New York, USA; Indianapolis, Indiana, USA; Monterey Bay, California, USA; Nashville, Tennessee, USA; Montreal, Quebec, Canada; Atlantic City, New Jersey, USA; Nanaimo, Vancouver Island, British Columbia, Canada; Birmingham, Alabama, USA; Cedar Rapids, Iowa, USA; Columbia, South Carolina, USA; Philadelphia, Pennsylvania, USA; Long Beach, California, USA; Woodstock, Ontario, Canada; Phoenix, Arizona, USA; Green Bay, Wisconsin, USA",22,0.682
+2026-09,South America,South America,13,17,"Valledupar, Colombia; Florianópolis, Santa Catarina, Brazil; Maracay, Venezuela; Riobamba, Ecuador; Luján, Buenos Aires Province, Argentina; Santiago, Chile; Ayacucho, Buenos Aires Province, Argentina; Potosí, Bolivia; Punta Arenas, Chile; Ancud, Chiloé, Chile; Bogotá, Colombia; Bahía Blanca, Buenos Aires Province, Argentina; Puerto Madryn, Chubut, Argentina; Salar de Uyuni, Bolivia; Cotapachi, Bolivia; Belo Horizonte, Minas Gerais, Brazil; Santarém, Pará, Brazil",22,0.591
+2026-09,South Asia,Asia,8,9,"Darjeeling, West Bengal, India; Jalalabad, Afghanistan; Jamnagar, Gujarat, India; Kandahar, Afghanistan; Lucknow, Uttar Pradesh, India; Sigiriya, Sri Lanka; Mount Everest, Nepal; Kolkata, West Bengal, India; New Delhi, Delhi, India",22,0.364
+2026-09,Northern Europe,Europe,6,7,"Kingston upon Hull, England, UK; Gibraltar, United Kingdom; Stonehenge, United Kingdom; London, England, United Kingdom; Copenhagen, Denmark; Oulu, Finland; Snowdon, Wales, UK",22,0.273
+2026-09,Middle East,Middle East,6,6,"Basra, Iraq; Mashhad, Iran; Yerevan, Armenia; Baku, Azerbaijan; Adana, Türkiye; Derinkuyu Underground City, Türkiye",22,0.273
+2026-09,Southern Europe,Europe,6,6,"Tirana, Albania; Messina, Sicily, Italy; Valletta, Malta; Trieste, Italy; Thessaloniki, Greece; Zaragoza, Spain",22,0.273
+2026-09,East Asia,Asia,5,8,"Pyongyang, North Korea; Fukui, Japan; Lijiang, Yunnan, China; Tokyo, Japan; Lhasa, Tibet, China; Guangzhou, Guangdong, China; Hamhung, North Korea; Dalian, Liaoning, China",22,0.227
+2026-09,Eastern Europe,Europe,5,6,"Poznań, Poland; Cherkasy, Ukraine; Warsaw, Poland; Odessa, Ukraine; Chelyabinsk, Chelyabinsk Oblast, Russia; Budapest, Hungary",22,0.227
+2026-09,Australia & New Zealand,Oceania,5,5,"Wellington, New Zealand; Perth, Western Australia, Australia; Christchurch, New Zealand; Toowoomba, Queensland, Australia; Sydney, New South Wales, Australia",22,0.227
+2026-09,East Africa,Africa,5,5,"Adwa, Tigray, Ethiopia; Toamasina, Madagascar; Dodoma, Tanzania; Beira, Mozambique; Tsingy de Bemaraha, Madagascar",22,0.227
+2026-09,Mexico & Central America,Central America & Caribbean,4,5,"Puntarenas, Costa Rica; Tapachula, Chiapas, Mexico; Guatemala City, Guatemala; Panama City, Panama; San José, Costa Rica",22,0.182
+2026-09,Western Europe,Europe,4,5,"Basel, Switzerland; Geneva, Switzerland; Dortmund, Germany; Berlin, Germany; Delft, Netherlands",22,0.182
+2026-09,Southeast Asia,Asia,4,4,"Nha Trang, Vietnam; Denpasar, Bali, Indonesia; Ubud, Bali, Indonesia; Kupang, East Nusa Tenggara, Indonesia",22,0.182
+2026-09,West Africa,Africa,4,4,"Enugu, Nigeria; Kumasi, Ghana; Bissau, Guinea-Bissau; Kano, Nigeria",22,0.182
+2026-09,Southern Africa,Africa,2,2,"Cape Town, South Africa; Gaborone, Botswana",22,0.091
+2026-09,Central Asia,Asia,1,1,"Baikonur, Kazakhstan",22,0.045
+2026-09,North Africa,Africa,1,1,"Tobruk, Libya",22,0.045
+2026-09,Pacific Islands,Oceania,1,1,"Port Moresby, Papua New Guinea",22,0.045
+2026-10,"US, Canada & Greenland",North America,24,26,"Gainesville, Florida, USA; Toronto, Ontario, Canada; Victoria, British Columbia, Canada; Kalamazoo, Michigan, USA; Fort Knox, Kentucky, USA; Mobile, Alabama, USA; Tucson, Arizona, USA; Klamath Falls, Oregon, USA; Albuquerque, New Mexico, USA; Monowi, Nebraska, USA; San Francisco, California, USA; St George's, Bermuda; Salt Lake City, Utah, USA; Honolulu, Hawaii, USA; Houston, Texas, USA; Nuuk, Greenland; Winnipeg, Manitoba, Canada; Tulsa, Oklahoma, USA; Butte, Montana, USA; Wichita, Kansas, USA; Jacksonville, Florida, USA; Mount Katahdin, Maine, USA; Tuskegee, Alabama, USA; Utqiaġvik (Barrow), Alaska, USA; University of California, Los Angeles (UCLA), USA; Dayton, Ohio, USA",30,0.8
+2026-10,Eastern Europe,Europe,12,12,"Szeged, Hungary; Ostrava, Czech Republic; Gdańsk, Poland; Kraków, Poland; Warsaw, Poland; Sofia, Bulgaria; St. Petersburg, Russia; Kropyvnytskyi, Ukraine; Burgas, Bulgaria; Kazan, Tatarstan, Russia; Hradec Králové, Czechia; Cluj-Napoca, Romania",30,0.4
+2026-10,Northern Europe,Europe,12,12,"Belfast, Northern Ireland, United Kingdom; Larvik, Norway; Trondheim, Norway; Reykjavík, Iceland; Rovaniemi, Finland; Turku, Finland; Newcastle upon Tyne, England, United Kingdom; Dundee, Scotland, UK; Isles of Scilly, England; Copenhagen, Denmark; Stockholm, Sweden; Cork, Ireland",30,0.4
+2026-10,East Asia,Asia,11,14,"Miaoli City, Taiwan; Ryotsu, Sado Island, Japan; Tainan, Taiwan; Wakayama, Japan; Guangzhou, Guangdong, China; Nagasaki, Japan; Xi'an, Shaanxi, China; Kōchi, Japan; Beijing, China; Kyoto, Japan; Hiroshima, Japan; Kinmen, Taiwan; Miyazaki, Japan; Hefei, Anhui, China",30,0.367
+2026-10,South America,South America,10,11,"Santa Cruz de la Sierra, Bolivia; Maracaibo, Venezuela; Pucallpa, Peru; Concepción, Chile; La Paz, Bolivia; Cochabamba, Bolivia; Petrópolis, Rio de Janeiro, Brazil; Rio de Janeiro, Brazil; Cabangu, Minas Gerais, Brazil; Santos, São Paulo, Brazil",30,0.333
+2026-10,Western Europe,Europe,10,10,"Leiden, Netherlands; Dijon, France; Nuremberg, Germany; Paris, France; Zurich, Switzerland; Geel, Belgium; Vienna, Austria; The Matterhorn, Switzerland/Italy; Frankfurt, Germany; Wittenberg, Germany",30,0.333
+2026-10,Southeast Asia,Asia,8,8,"Makassar, Sulawesi, Indonesia; Huế, Vietnam; Baguio, Philippines; Bangkok, Thailand; Yangon, Myanmar; Jakarta, Indonesia; Phnom Penh, Cambodia",30,0.267
+2026-10,Australia & New Zealand,Oceania,6,7,"Hamilton, New Zealand; Sydney, New South Wales, Australia; Newcastle, New South Wales, Australia; Melbourne, Victoria, Australia; Albury, New South Wales, Australia; Geelong, Victoria, Australia; Uluru (Ayers Rock), Northern Territory, Australia",30,0.2
+2026-10,West Africa,Africa,5,6,"Dori, Burkina Faso; Accra, Ghana; Jos, Nigeria; Abeokuta, Nigeria; Freetown, Sierra Leone; Lagos, Nigeria",30,0.167
+2026-10,South Asia,Asia,5,5,"Kathmandu, Nepal; Ratnagiri, Maharashtra, India; Lahore, Pakistan; Agra, India; Hyderabad, Telangana, India",30,0.167
+2026-10,East Africa,Africa,4,5,"Maputo, Mozambique; Lusaka, Zambia; Antananarivo, Madagascar; Jinja, Uganda; Toamasina, Madagascar",30,0.133
+2026-10,North Africa,Africa,4,5,"Marrakech, Morocco; Cairo, Egypt; Bizerte, Tunisia; Valley of the Kings, Egypt; Alexandria, Egypt",30,0.133
+2026-10,Southern Africa,Africa,4,5,"Thaba Bosiu, Lesotho; Bloemfontein, South Africa; Windhoek, Namibia; Johannesburg, South Africa; Pretoria, South Africa",30,0.133
+2026-10,Southern Europe,Europe,4,5,"Turin, Italy; Celje, Slovenia; Las Palmas, Gran Canaria, Spain; Bologna, Italy; Bilbao, Spain",30,0.133
+2026-10,Caribbean,Central America & Caribbean,4,4,"Cap-Haïtien, Haiti; Port-au-Prince, Haiti; San Juan, Puerto Rico; Holguín, Cuba",30,0.133
+2026-10,Middle East,Middle East,4,4,"Tel Aviv, Israel; Babylon, Iraq; Al-Qurnah, Iraq; Istanbul, Türkiye",30,0.133
+2026-10,Central Africa,Africa,3,3,"Bukavu, Democratic Republic of the Congo; Ciudad de la Paz, Equatorial Guinea; Douala, Cameroon",30,0.1
+2026-10,Pacific Islands,Oceania,3,3,"Nuku'alofa, Tongatapu, Tonga; Guadalcanal, Solomon Islands; Yaren, Nauru",30,0.1
+2026-10,Central Asia,Asia,2,2,"Semey, Kazakhstan; Almaty, Kazakhstan",30,0.067
+2026-10,Mexico & Central America,North America,2,2,"Morelia, Michoacán, Mexico; Limón, Costa Rica",30,0.067
+2026-10,Antarctica,Antarctica,1,1,"Elephant Island, Antarctica",30,0.033
+2026-11,"US, Canada & Greenland",North America,19,22,"Minot, North Dakota, USA; Burbank, California, USA; Springfield, Illinois, USA; Lansing, Michigan, USA; Springfield, Massachusetts, USA; Halifax, Nova Scotia, Canada; Syracuse, New York, USA; Niagara Falls, USA/Canada; Resolute, Nunavut, Canada; Washington DC, District of Columbia, USA; Hoboken, New Jersey, USA; Arecibo, Puerto Rico, USA; Oakland, California, USA; Las Vegas, Nevada, USA; Atlantic City, New Jersey, USA; Houston, Texas, USA; Anchorage, Alaska, USA; Texarkana, Texas/Arkansas, USA; Columbia, Missouri, USA; Swift Current, Saskatchewan, Canada; Saint Paul, Minnesota, USA; Berkeley, California, USA",27,0.704
+2026-11,East Asia,Asia,14,16,"Osaka, Japan; Takasaki, Japan; Gifu, Japan; Jiaxing, Zhejiang, China; Seoul, South Korea; Yueyang, Hunan, China; Kanazawa, Japan; Kowloon, Hong Kong, China; Pyongyang, North Korea; Hong Kong, China; Yokohama, Japan; Luoyang, Henan, China; Niigata, Japan; Wonsan, North Korea; Fuzhou, Jiangxi, China",27,0.519
+2026-11,Western Europe,Europe,12,15,"Essen, Germany; Berlin, Germany; Linz, Austria; Nantes, France; Hanover, Germany; Montpellier, France; Brussels, Belgium; Erfurt, Germany; Monaco; Halle (Saale), Germany; Amiens, France; Graz, Austria; Leeuwarden, Netherlands; Versailles, France; Biarritz, France",27,0.444
+2026-11,South America,South America,9,10,"Barranquilla, Colombia; Santa Fe, Argentina; Ibarra, Ecuador; Georgetown, Guyana; Belém, Pará, Brazil; Asunción, Paraguay; Paramaribo, Suriname; Mendoza, Mendoza, Argentina; Ciudad del Este, Paraguay; Cajamarca, Peru",27,0.333
+2026-11,Southern Europe,Europe,9,10,"Rome, Italy; Taranto, Italy; Tirana, Albania; Lisbon, Portugal; Naples, Italy; Pisa, Italy; Trento, Italy; Granada, Spain; Siena, Italy; A Coruña, Spain",27,0.333
+2026-11,South Asia,Asia,8,10,"Galle, Sri Lanka; Thimphu, Bhutan; Mumbai, Maharashtra, India; Gujranwala, Pakistan; Dhaka, Bangladesh; Nashik, Maharashtra, India; Surat, Gujarat, India; Chittagong, Bangladesh; Delhi, Delhi, India; Herat, Afghanistan",27,0.296
+2026-11,Eastern Europe,Europe,8,8,"Novosibirsk, Novosibirsk Oblast, Russia; Warsaw, Poland; Moscow, Russia; Poznań, Poland; Olomouc, Czechia; Prague, Czechia; Krakow, Poland; Vyborg, Leningrad Oblast, Russia",27,0.296
+2026-11,Southeast Asia,Asia,6,6,"Singapore; Bacolod, Philippines; George Town, Malaysia; Surabaya, Java, Indonesia; Manila, Philippines; Batangas City, Philippines",27,0.222
+2026-11,Australia & New Zealand,Oceania,5,5,"Port Hedland, Western Australia, Australia; Mildura, Victoria, Australia; Palmerston North, New Zealand; Wellington, New Zealand; Hobart, Tasmania, Australia",27,0.185
+2026-11,Middle East,Middle East,5,5,"Hattusa, Türkiye; Tehran, Iran; Mafraq, Jordan; Petra, Jordan; Haifa, Israel",27,0.185
+2026-11,Northern Europe,Europe,5,5,"Oslo, Norway; Karlstad, Sweden; Sheffield, England; Waterford, Ireland; Stockholm, Sweden",27,0.185
+2026-11,East Africa,Africa,4,4,"Kampala, Uganda; Mutsamudu, Comoros; Harare, Zimbabwe; Lilongwe, Malawi",27,0.148
+2026-11,Mexico & Central America,Central America & Caribbean,4,4,"Panama Canal, Panama; Arenal Volcano, Costa Rica; Guerrero Negro, Baja California Sur, Mexico; Belize City, Belize",27,0.148
+2026-11,Caribbean,Central America & Caribbean,3,4,"Kingston, Jamaica; Santiago de Cuba, Cuba; Spanish Town, Jamaica; Havana, Cuba",27,0.111
+2026-11,Central Africa,Africa,3,3,"Kinshasa, Democratic Republic of the Congo; Bangui, Central African Republic; Yaoundé, Cameroon",27,0.111
+2026-11,Pacific Islands,Oceania,3,3,"Palikir, Pohnpei, Federated States of Micronesia; Apia, Samoa; Nouméa, New Caledonia, France Overseas Territory",27,0.111
+2026-11,North Africa,Africa,2,2,"Aswan, Egypt; Omdurman, Sudan",27,0.074
+2026-11,West Africa,Africa,2,2,"Onitsha, Nigeria; Dakar, Senegal",27,0.074
+2026-11,Southern Africa,Africa,1,1,"Gaborone, Botswana",27,0.037
+2026-12,"US, Canada & Greenland",North America,5,8,"Santa Barbara, California, USA; Gander, Newfoundland and Labrador, Canada; New Orleans, Louisiana, USA; Halifax, Nova Scotia, Canada; Kiska Island, Aleutian Islands, Alaska, USA; Harvard University, Massachusetts, USA; San Diego, California, USA; Hartford, Connecticut, USA",9,0.556
+2026-12,Northern Europe,Europe,4,4,"Dundee, Scotland; Tallinn, Estonia; Tampere, Finland; Norwich, England",9,0.444
+2026-12,Western Europe,Europe,4,4,"Vlissingen, Netherlands; Geneva, Switzerland; Stuttgart, Germany; Paris, France",9,0.444
+2026-12,East Africa,Africa,3,4,"Kampala, Uganda; Arusha, Tanzania; Maputo, Mozambique; Dar es Salaam, Tanzania",9,0.333
+2026-12,South America,South America,3,4,"Ouro Preto, Minas Gerais, Brazil; Huancayo, Peru; Ayacucho, Peru; Potosí, Bolivia",9,0.333
+2026-12,East Asia,Asia,3,3,"Yichang, Hubei, China; Xiamen, Fujian, China; Kobe, Japan",9,0.333
+2026-12,Southern Europe,Europe,3,3,"Gibraltar; Pristina, Kosovo; Belgrade, Serbia",9,0.333
+2026-12,North Africa,Africa,2,3,"Giza, Egypt; Agadir, Morocco; Oran, Algeria",9,0.222
+2026-12,Australia & New Zealand,Oceania,2,2,"Flying Fish Cove, Christmas Island, Australia; Darwin, Northern Territory, Australia",9,0.222
+2026-12,Southeast Asia,Asia,2,2,"Pontianak, Kalimantan, Indonesia; Bangkok, Thailand",9,0.222
+2026-12,Middle East,Middle East,1,2,"Manama, Bahrain; Rey, Iran",9,0.111
+2026-12,Antarctica,Antarctica,1,1,"Villa las Estrellas, Antarctica",9,0.111
+2026-12,Caribbean,Central America & Caribbean,1,1,"Camagüey, Cuba",9,0.111
+2026-12,Eastern Europe,Europe,1,1,"Smolensk, Smolensk Oblast, Russia",9,0.111
+2026-12,Mexico & Central America,Central America & Caribbean,1,1,"Antigua Guatemala, Guatemala",9,0.111
+2026-12,South Asia,Asia,1,1,"Rangpur, Bangladesh",9,0.111
+2026-12,Southern Africa,Africa,1,1,"Durban, South Africa",9,0.111
