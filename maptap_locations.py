@@ -7,14 +7,20 @@ Reads a MapTap history CSV (Date, Round N Location, ...), tags each day's five
 locations with a country, region and subregion (e.g. East Asia), and counts per
 month how many games featured each subregion. Your scores are not used.
 
+Difficulty comes from the round slot, which is the game's own rating: its final
+score weights the rounds 1, 1, 2, 3, 3, so rounds 1-2 are easy, round 3 is
+medium and rounds 4-5 are hard. The charts split each subregion's locations
+into those three levels.
+
 The 1st of each month is left out by default (the group's special game day).
 Pass --include-first-days to count it.
 
 Output (in --out, default output/):
     locations.csv          one row per location shown, with country/region/subregion
-    monthly_subregions.csv month x subregion: games, locations, share of games,
-                           and the place names
-    games_by_subregion_YYYY-MM.png  one chart per month
+    monthly_subregions.csv month x subregion: games, locations (all, easy, medium,
+                           hard), share of games, and the place names
+    locations_by_subregion_YYYY-MM.png  one chart per month, colored by difficulty
+    locations_by_subregion_all.png      the same chart for every month together
 """
 import argparse
 from pathlib import Path
@@ -31,7 +37,12 @@ COUNTRY_FIXES = {
     "Czech Republic": "Czechia", "Switzerland/Italy": "Switzerland",
     "USA/Canada": "USA", "Turkey": "Türkiye",
 }
-BLUE, GREY, INK, MUTED = "#257de0", "#c9ced6", "#1f2328", "#5b6470"
+# Round slot -> difficulty, from the game's round weights (1, 1, 2, 3, 3).
+DIFFICULTY = {1: "Easy", 2: "Easy", 3: "Medium", 4: "Hard", 5: "Hard"}
+LEVELS = ["Easy", "Medium", "Hard"]
+# One blue, light to dark, so the order easy -> hard shows in the color.
+LEVEL_COLORS = {"Easy": "#84b9f3", "Medium": "#257de0", "Hard": "#0f4a96"}
+INK, MUTED = "#1f2328", "#5b6470"
 
 
 def country_of(location):
@@ -51,6 +62,7 @@ def load_locations(path, include_first):
     if not include_first:
         locs = locs[~locs["first_of_month"]]
     locs["month"] = locs["date"].dt.to_period("M").astype(str)
+    locs["difficulty"] = locs["round"].map(DIFFICULTY)
     locs["country"] = locs["location"].map(country_of)
     table = pd.read_csv(HERE / "country_regions.csv")
     locs = locs.merge(table, on="country", how="left")
@@ -66,6 +78,8 @@ def monthly(locs):
         "region": g["region"].first(),
         "games": g["date"].nunique(),
         "locations": g.size(),
+        **{f"{lv.lower()}_locations": g["difficulty"].agg(lambda d, lv=lv: int((d == lv).sum()))
+           for lv in LEVELS},
         "places": g["location"].agg(lambda s: "; ".join(dict.fromkeys(s))),
     }).reset_index()
     out["games_in_month"] = out["month"].map(games_in_month)
@@ -73,36 +87,47 @@ def monthly(locs):
     return out.sort_values(["month", "games", "locations"], ascending=[True, False, False])
 
 
-def plot_month(m, all_subregions, path):
-    d = m.set_index("subregion").reindex(all_subregions)
-    d["games"] = d["games"].fillna(0).astype(int)
-    d = d.sort_values("games", ascending=True)
-    n_games = int(m["games_in_month"].iloc[0])
-    month_name = pd.Period(m["month"].iloc[0]).strftime("%B %Y")
-    top = d.index[-1]
+def plot_difficulty(locs, all_subregions, title_period, n_games, path):
+    """Horizontal stacked bars: locations per subregion, split easy/medium/hard."""
+    d = (locs.groupby(["subregion", "difficulty"]).size().unstack(fill_value=0)
+         .reindex(index=all_subregions, columns=LEVELS, fill_value=0))
+    d["total"] = d[LEVELS].sum(axis=1)
+    d = d.sort_values(["total", "Hard"], ascending=True)
+    # Headline: the subregion whose locations were most often hard, among those
+    # with enough locations to mean something. 2 of 5 rounds are hard, so 40% is
+    # what an even spread would give.
+    min_n = max(5, round(0.04 * d["total"].sum()))
+    big = d[d["total"] >= min_n]
+    share = (big["Hard"] / big["total"]).sort_values(kind="stable")
+    hard_top = share.index[-1]
 
-    fig, ax = plt.subplots(figsize=(7.5, 0.32 * len(d) + 1.6))
-    colors = [BLUE if g > 0 else GREY for g in d["games"]]
-    ax.barh(d.index, d["games"], color=colors, height=0.65)
-    for y, g in enumerate(d["games"]):
-        ax.text(g + 0.2, y, str(g), va="center", fontsize=9,
-                color=INK if g else MUTED)
-    ax.set_xlim(0, max(n_games, d["games"].max()) + 1.5)
-    ax.axvline(n_games, color=MUTED, lw=0.8, ls=(0, (3, 3)))
-    ax.text(n_games - 0.2, 0, f"all {n_games} games", color=MUTED, fontsize=8,
-            va="center", ha="right")
-    ax.set_xlabel("Games with at least one location there")
-    for s in ("top", "right", "left"):
-        ax.spines[s].set_visible(False)
+    fig, ax = plt.subplots(figsize=(7.5, 0.32 * len(d) + 2.0))
+    left = pd.Series(0, index=d.index)
+    for lv in LEVELS:
+        ax.barh(d.index, d[lv], left=left, color=LEVEL_COLORS[lv], height=0.65,
+                edgecolor="white", linewidth=1, label=lv)
+        left = left + d[lv]
+    for y, (tot, hard) in enumerate(zip(d["total"], d["Hard"])):
+        label = f"{tot}  ({hard} hard)" if hard else str(tot)
+        ax.text(tot + 0.3, y, label, va="center", fontsize=8.5,
+                color=INK if tot else MUTED)
+    ax.set_xlim(0, d["total"].max() * 1.22 + 1)
+    ax.set_xlabel("Locations shown (5 a game: 2 easy, 1 medium, 2 hard)")
+    for side in ("top", "right", "left"):
+        ax.spines[side].set_visible(False)
     ax.tick_params(axis="y", length=0, labelsize=9)
     ax.tick_params(axis="x", labelsize=8, colors=MUTED)
-    fig.text(0.02, 0.985, f"{month_name}: {top} came up in "
-             f"{int(d.loc[top, 'games'])} of {n_games} games",
-             fontsize=12, weight="bold", color=INK, va="top")
-    fig.text(0.02, 0.985 - 0.5 / fig.get_figheight(),
-             "Each bar counts games that showed at least one location in that region. "
-             "Grey: none this month.", fontsize=8.5, color=MUTED, va="top")
-    fig.tight_layout(rect=(0, 0, 1, 1 - 0.7 / fig.get_figheight()))
+    ax.legend(ncol=3, loc="lower right", bbox_to_anchor=(1, 1.0), frameon=False,
+              fontsize=8.5, handlelength=1.2, columnspacing=1.2)
+    fig.text(0.02, 0.985, f"{title_period}: {hard_top} was hard in "
+             f"{int(d.loc[hard_top, 'Hard'])} of its {int(d.loc[hard_top, 'total'])} "
+             "locations", fontsize=12, weight="bold", color=INK, va="top")
+    fig.text(0.02, 0.985 - 0.45 / fig.get_figheight(),
+             f"{n_games} games. Rounds 1-2 count as easy, round 3 as medium, rounds 4-5 "
+             "as hard (the game's own score weights).\nAn even spread would make 40% "
+             f"of a region's locations hard. Headline counts regions with {min_n}+ "
+             "locations.", fontsize=8.5, color=MUTED, va="top", linespacing=1.4)
+    fig.tight_layout(rect=(0, 0, 1, 1 - 0.95 / fig.get_figheight()))
     fig.savefig(path, dpi=200)
     plt.close(fig)
 
@@ -122,8 +147,13 @@ def main():
     summary.to_csv(out / "monthly_subregions.csv", index=False)
 
     all_subregions = sorted(locs["subregion"].unique())
-    for month, m in summary.groupby("month"):
-        plot_month(m, all_subregions, out / f"games_by_subregion_{month}.png")
+    for month, m in locs.groupby("month"):
+        plot_difficulty(m, all_subregions, pd.Period(month).strftime("%B %Y"),
+                        m["date"].nunique(), out / f"locations_by_subregion_{month}.png")
+    first, last = (pd.Period(x).strftime("%b %Y") for x in (locs["month"].min(),
+                                                          locs["month"].max()))
+    plot_difficulty(locs, all_subregions, f"{first} to {last}", locs["date"].nunique(),
+                    out / "locations_by_subregion_all.png")
 
     days = pd.date_range(df["Date"].min(), df["Date"].max())
     missing = sorted(set(days.date) - set(df["Date"].dt.date))

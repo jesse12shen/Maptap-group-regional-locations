@@ -13,6 +13,7 @@ There are no tests. To check a change, run the command above and compare `monthl
 
 ## Rules
 
+- Difficulty is the round slot (1-2 easy, 3 medium, 4-5 hard, from the game's 1-1-2-3-3 score weights), never player scores.
 - Leave out the 1st of each month by default (the group's special game day); `--include-first-days` counts it.
 - Odd scores on special days, like the Oct 2, 2026 antipodes game, are real. Don't clean them out.
 - Nov 2 and Nov 21, 2026 have no game in the example data. That gap is known, not a bug.

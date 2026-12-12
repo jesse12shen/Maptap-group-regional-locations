@@ -56,14 +56,16 @@ Notes on the example data:
 - **Country:** taken from the last part of the location name, with a few fixes (for example `England` becomes `United Kingdom`, and French overseas territories use the territory's name).
 - **Region and subregion:** looked up in `country_regions.csv`, which maps each country to one of 21 subregions such as East Asia or Western Europe. If the script prints an unmapped country, add a row for it.
 - **Monthly counts:** a game counts toward a subregion if at least one of its five locations is there.
+- **Difficulty:** each location is rated by its round, using the game's own score weights (1, 1, 2, 3, 3): rounds 1 and 2 are easy, round 3 is medium, rounds 4 and 5 are hard. Scores aren't used, so the rating reflects where the game chose to put a place, not how well anyone did. An even spread would make 40% of a region's locations hard.
 
 ## Output
 
 Results go to `output/` by default:
 
 - `locations.csv`: one row per location shown, with its country, region and subregion.
-- `monthly_subregions.csv`: games and locations per subregion per month, with the place names.
-- `games_by_subregion_YYYY-MM.png`: one bar chart per month.
+- `monthly_subregions.csv`: games and locations per subregion per month (with easy, medium and hard location counts), and the place names.
+- `locations_by_subregion_YYYY-MM.png`: one chart per month, with each subregion's locations split into easy, medium and hard.
+- `locations_by_subregion_all.png`: the same chart for every month together.
 
 ## Getting help
 
