@@ -15,6 +15,6 @@ There are no tests. To check a change, run the command above and compare `monthl
 
 - Leave out the 1st of each month by default (the group's special game day); `--include-first-days` counts it.
 - Odd scores on special days, like the Oct 2, 2026 antipodes game, are real. Don't clean them out.
-- Nov 2 and Nov 21, 2026 are missing from the example data on purpose.
+- Nov 2 and Nov 21, 2026 have no game in the example data. That gap is known, not a bug.
 - When the script reports an unmapped country, add a row to `country_regions.csv` (country, region, subregion) instead of special-casing it in code. Spelling fixes for country names go in `COUNTRY_FIXES`.
 - The repo is public, so anything committed under `data/` can be seen by anyone.
